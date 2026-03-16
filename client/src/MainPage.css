@@ -1,0 +1,76 @@
+.page{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    min-height: 95vh;
+    
+    margin: 0;
+    height: auto;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+.notePage{
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 10px;
+    row-gap: 20px;
+}
+.plius {
+    border-radius: 50% !important;
+  font-size: 28px !important;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+   display: flex !important; 
+   align-items: center; 
+   justify-content: center; 
+  line-height: 0.7 !important;
+  align-self: flex-end;
+  flex-shrink: 0;
+    margin: 20px  20px;
+    color: white !important; 
+    
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.plius:hover {
+  box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+  transform: translate(1px, 1px);
+  cursor: pointer;
+  /*background-color: rgb(161, 78, 10) !important;*/
+   filter: brightness(90%);
+}
+.card {
+     
+  box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.2);
+  padding: 0 !important;
+  border-radius: 6px;
+   width: 18rem;
+
+}
+.card-body{
+    padding: 0 !important;
+}
+.card-title {
+    
+    border-top-right-radius: 6px;
+    border-top-left-radius: 6px;
+    
+    color: white !important;
+    
+    background-color: rgb(192, 90, 7);
+    padding: 15px 25px 10px 25px;
+    margin: 0 !important;
+    
+}
+p {
+    padding: 20px 25px 25px 25px;
+}
+.container {
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns: 21fr 1fr;
+}
+
+/*withd: 8.262px*/

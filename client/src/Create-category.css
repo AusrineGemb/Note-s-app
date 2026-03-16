@@ -1,0 +1,45 @@
+
+.color-picker-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1{
+  margin: 50px;
+  font-size: 3rem;
+}
+
+label{
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+input[type="color"]{
+  width: 75px;
+  height: 50px;
+  padding: 5px;
+  border-radius: 10px;
+  border: 3px solid hsl(0, 0%, 80%);
+}
+
+.title {
+  padding-right: 5px;
+}
+
+.but{
+  margin-top: 20px;
+  
+} 
+
+.center{
+  text-align: center !important;
+}
+
+.but:hover{
+   filter: brightness(80%);
+}
+.delete{
+  text-align: left;
+}
